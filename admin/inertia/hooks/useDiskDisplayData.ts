@@ -32,6 +32,22 @@ export function getAllDiskDisplayItems(
   }
 
   if (fsSize && fsSize.length > 0) {
+    // Prefer the storage mount — it reflects the real host disk, not Docker's virtual disk
+    const storageMounted = fsSize.find(
+      (fs) => fs.mount === '/app/storage' || fs.mount === '/storage'
+    )
+    if (storageMounted) {
+      return [{
+        label: 'Host Storage',
+        value: storageMounted.use || 0,
+        total: formatBytes(storageMounted.size),
+        used: formatBytes(storageMounted.used),
+        subtext: `${formatBytes(storageMounted.used)} / ${formatBytes(storageMounted.size)}`,
+        totalBytes: storageMounted.size,
+        usedBytes: storageMounted.used,
+      }]
+    }
+
     const seen = new Set<number>()
     const uniqueFs = fsSize.filter((fs) => {
       if (fs.size <= 0 || seen.has(fs.size)) return false
@@ -70,6 +86,16 @@ export function getPrimaryDiskInfo(
   }
 
   if (fsSize && fsSize.length > 0) {
+    // Prefer the filesystem where NOMAD actually stores data — this reflects the real
+    // host disk space, even when running inside Docker (where overlay/vda1 report the
+    // VM's virtual disk size instead of the host's actual available space)
+    const storageMounted = fsSize.find(
+      (fs) => fs.mount === '/app/storage' || fs.mount === '/storage'
+    )
+    if (storageMounted) {
+      return { totalSize: storageMounted.size, totalUsed: storageMounted.used }
+    }
+
     const realDevices = fsSize.filter((fs) => fs.fs.startsWith('/dev/'))
     const primary =
       realDevices.length > 0

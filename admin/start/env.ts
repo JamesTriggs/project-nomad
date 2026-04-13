@@ -30,6 +30,15 @@ export default await Env.create(new URL('../', import.meta.url), {
 
   /*
   |----------------------------------------------------------
+  | Variables for overriding collection manifest spec URLs
+  |----------------------------------------------------------
+  */
+  SPEC_URL_ZIM_CATEGORIES: Env.schema.string.optional(),
+  SPEC_URL_MAPS: Env.schema.string.optional(),
+  SPEC_URL_WIKIPEDIA: Env.schema.string.optional(),
+
+  /*
+  |----------------------------------------------------------
   | Variables for configuring session package
   |----------------------------------------------------------
   */

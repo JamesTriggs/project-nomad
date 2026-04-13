@@ -3,6 +3,8 @@ import vine from '@vinejs/vine'
 import logger from '@adonisjs/core/services/logger'
 import { DateTime } from 'luxon'
 import { join } from 'path'
+import { readFile } from 'node:fs/promises'
+import env from '#start/env'
 import CollectionManifest from '#models/collection_manifest'
 import InstalledResource from '#models/installed_resource'
 import { zimCategoriesSpecSchema, mapsSpecSchema, wikipediaSpecSchema } from '#validators/curated_collections'
@@ -22,10 +24,19 @@ import type {
   SpecTier,
 } from '../../types/collections.js'
 
-const SPEC_URLS: Record<ManifestType, string> = {
+const DEFAULT_SPEC_URLS: Record<ManifestType, string> = {
   zim_categories: 'https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/refs/heads/main/collections/kiwix-categories.json',
   maps: 'https://github.com/Crosstalk-Solutions/project-nomad/raw/refs/heads/main/collections/maps.json',
   wikipedia: 'https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/refs/heads/main/collections/wikipedia.json',
+}
+
+function getSpecUrl(type: ManifestType): string {
+  const envOverrides: Record<ManifestType, string | undefined> = {
+    zim_categories: env.get('SPEC_URL_ZIM_CATEGORIES'),
+    maps: env.get('SPEC_URL_MAPS'),
+    wikipedia: env.get('SPEC_URL_WIKIPEDIA'),
+  }
+  return envOverrides[type] || DEFAULT_SPEC_URLS[type]
 }
 
 const VALIDATORS: Record<ManifestType, any> = {
@@ -41,11 +52,21 @@ export class CollectionManifestService {
 
   async fetchAndCacheSpec(type: ManifestType): Promise<boolean> {
     try {
-      const response = await axios.get(SPEC_URLS[type], { timeout: 15000 })
+      const specUrl = getSpecUrl(type)
+      let data: any
+
+      if (specUrl.startsWith('/')) {
+        const raw = await readFile(specUrl, 'utf-8')
+        data = JSON.parse(raw)
+        logger.info(`[CollectionManifestService] Loaded ${type} spec from local file: ${specUrl}`)
+      } else {
+        const response = await axios.get(specUrl, { timeout: 15000 })
+        data = response.data
+      }
 
       const validated = await vine.validate({
         schema: VALIDATORS[type],
-        data: response.data,
+        data,
       })
 
       const existing = await CollectionManifest.find(type)

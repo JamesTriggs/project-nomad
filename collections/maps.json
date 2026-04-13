@@ -1,9 +1,399 @@
 {
-  "spec_version": "2026-02-11",
+  "spec_version": "2026-04-09",
   "collections": [
     {
-      "name": "Pacific Region",
-      "slug": "pacific",
+      "name": "Europe \u2014 United Kingdom",
+      "slug": "europe-united-kingdom",
+      "description": "Map tiles for England, Scotland, Wales, and Northern Ireland.",
+      "icon": "IconMap",
+      "language": "en",
+      "resources": [
+        {
+          "id": "england",
+          "version": "2026-04",
+          "title": "England",
+          "description": "Map tiles for England.",
+          "url": "https://build.protomaps.com/20260409.pmtiles",
+          "size_mb": 2150
+        },
+        {
+          "id": "scotland",
+          "version": "2026-04",
+          "title": "Scotland",
+          "description": "Map tiles for Scotland.",
+          "url": "https://build.protomaps.com/20260409.pmtiles",
+          "size_mb": 612
+        },
+        {
+          "id": "wales",
+          "version": "2026-04",
+          "title": "Wales",
+          "description": "Map tiles for Wales.",
+          "url": "https://build.protomaps.com/20260409.pmtiles",
+          "size_mb": 255
+        },
+        {
+          "id": "northern_ireland",
+          "version": "2026-04",
+          "title": "Northern Ireland",
+          "description": "Map tiles for Northern Ireland.",
+          "url": "https://build.protomaps.com/20260409.pmtiles",
+          "size_mb": 138
+        }
+      ]
+    },
+    {
+      "name": "Europe \u2014 France",
+      "slug": "europe-france",
+      "description": "Map tiles for France by region.",
+      "icon": "IconMap",
+      "language": "en",
+      "resources": [
+        {
+          "id": "france_northwest",
+          "version": "2026-03-20",
+          "title": "France Northwest",
+          "description": "Brittany, Normandy, and the Loire Valley.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/france_northwest_20260320.pmtiles",
+          "size_mb": 1161
+        },
+        {
+          "id": "france_ne_west",
+          "version": "2026-03-20",
+          "title": "France Northeast West",
+          "description": "Western part of northeastern France.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/france_ne_west_20260320.pmtiles",
+          "size_mb": 1076
+        },
+        {
+          "id": "france_ne_east",
+          "version": "2026-03-20",
+          "title": "France Northeast East",
+          "description": "Eastern France including Alsace.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/france_ne_east_20260320.pmtiles",
+          "size_mb": 1321
+        },
+        {
+          "id": "france_southwest",
+          "version": "2026-03-20",
+          "title": "France Southwest",
+          "description": "Bordeaux and the Pyrenees.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/france_southwest_20260320.pmtiles",
+          "size_mb": 1590
+        },
+        {
+          "id": "france_se_west",
+          "version": "2026-03-20",
+          "title": "France Southeast West",
+          "description": "Western part of southeastern France.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/france_se_west_20260320.pmtiles",
+          "size_mb": 1040
+        },
+        {
+          "id": "france_se_east",
+          "version": "2026-03-20",
+          "title": "France Southeast East",
+          "description": "The Riviera and French Alps.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/france_se_east_20260320.pmtiles",
+          "size_mb": 1199
+        }
+      ]
+    },
+    {
+      "name": "Europe \u2014 Germany",
+      "slug": "europe-germany",
+      "description": "Map tiles for Germany by state (Bundesland).",
+      "icon": "IconMap",
+      "language": "en",
+      "resources": [
+        {
+          "id": "de_baden_wuerttemberg",
+          "version": "2026-03-20",
+          "title": "Baden-W\u00fcrttemberg",
+          "description": "Map tiles for Baden-W\u00fcrttemberg.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_baden_wuerttemberg_20260320.pmtiles",
+          "size_mb": 900
+        },
+        {
+          "id": "de_bayern",
+          "version": "2026-03-20",
+          "title": "Bavaria",
+          "description": "Map tiles for Bavaria.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_bayern_20260320.pmtiles",
+          "size_mb": 1707
+        },
+        {
+          "id": "de_berlin",
+          "version": "2026-03-20",
+          "title": "Berlin",
+          "description": "Map tiles for Berlin.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_berlin_20260320.pmtiles",
+          "size_mb": 77
+        },
+        {
+          "id": "de_brandenburg",
+          "version": "2026-03-20",
+          "title": "Brandenburg",
+          "description": "Map tiles for Brandenburg.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_brandenburg_20260320.pmtiles",
+          "size_mb": 542
+        },
+        {
+          "id": "de_bremen",
+          "version": "2026-03-20",
+          "title": "Bremen",
+          "description": "Map tiles for Bremen.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_bremen_20260320.pmtiles",
+          "size_mb": 42
+        },
+        {
+          "id": "de_hamburg",
+          "version": "2026-03-20",
+          "title": "Hamburg",
+          "description": "Map tiles for Hamburg.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_hamburg_20260320.pmtiles",
+          "size_mb": 54
+        },
+        {
+          "id": "de_hessen",
+          "version": "2026-03-20",
+          "title": "Hessen",
+          "description": "Map tiles for Hessen.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_hessen_20260320.pmtiles",
+          "size_mb": 684
+        },
+        {
+          "id": "de_mecklenburg_vorpommern",
+          "version": "2026-03-20",
+          "title": "Mecklenburg-Vorpommern",
+          "description": "Map tiles for Mecklenburg-Vorpommern.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_mecklenburg_vorpommern_20260320.pmtiles",
+          "size_mb": 260
+        },
+        {
+          "id": "de_niedersachsen",
+          "version": "2026-03-20",
+          "title": "Lower Saxony",
+          "description": "Map tiles for Lower Saxony.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_niedersachsen_20260320.pmtiles",
+          "size_mb": 1342
+        },
+        {
+          "id": "de_nordrhein_westfalen",
+          "version": "2026-03-20",
+          "title": "North Rhine-Westphalia",
+          "description": "Map tiles for North Rhine-Westphalia.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_nordrhein_westfalen_20260320.pmtiles",
+          "size_mb": 1303
+        },
+        {
+          "id": "de_rheinland_pfalz",
+          "version": "2026-03-20",
+          "title": "Rhineland-Palatinate",
+          "description": "Map tiles for Rhineland-Palatinate.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_rheinland_pfalz_20260320.pmtiles",
+          "size_mb": 628
+        },
+        {
+          "id": "de_saarland",
+          "version": "2026-03-20",
+          "title": "Saarland",
+          "description": "Map tiles for Saarland.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_saarland_20260320.pmtiles",
+          "size_mb": 78
+        },
+        {
+          "id": "de_sachsen",
+          "version": "2026-03-20",
+          "title": "Saxony",
+          "description": "Map tiles for Saxony.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_sachsen_20260320.pmtiles",
+          "size_mb": 493
+        },
+        {
+          "id": "de_sachsen_anhalt",
+          "version": "2026-03-20",
+          "title": "Saxony-Anhalt",
+          "description": "Map tiles for Saxony-Anhalt.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_sachsen_anhalt_20260320.pmtiles",
+          "size_mb": 423
+        },
+        {
+          "id": "de_schleswig_holstein",
+          "version": "2026-03-20",
+          "title": "Schleswig-Holstein",
+          "description": "Map tiles for Schleswig-Holstein.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_schleswig_holstein_20260320.pmtiles",
+          "size_mb": 344
+        },
+        {
+          "id": "de_thueringen",
+          "version": "2026-03-20",
+          "title": "Thuringia",
+          "description": "Map tiles for Thuringia.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/de_thueringen_20260320.pmtiles",
+          "size_mb": 392
+        }
+      ]
+    },
+    {
+      "name": "Europe \u2014 Scandinavia",
+      "slug": "europe-scandinavia",
+      "description": "Map tiles for Denmark, Norway, and Sweden.",
+      "icon": "IconMap",
+      "language": "en",
+      "resources": [
+        {
+          "id": "denmark",
+          "version": "2026-03-20",
+          "title": "Denmark",
+          "description": "Map tiles for Denmark.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/denmark_20260320.pmtiles",
+          "size_mb": 844
+        },
+        {
+          "id": "norway_south",
+          "version": "2026-03-20",
+          "title": "Norway South",
+          "description": "Southern Norway including Oslo and Bergen.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/norway_south_20260320.pmtiles",
+          "size_mb": 1682
+        },
+        {
+          "id": "norway_north",
+          "version": "2026-03-20",
+          "title": "Norway North",
+          "description": "Northern Norway including Troms\u00f8.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/norway_north_20260320.pmtiles",
+          "size_mb": 1775
+        },
+        {
+          "id": "sweden_south_lower",
+          "version": "2026-03-20",
+          "title": "Sweden South",
+          "description": "Southern Sweden including Malm\u00f6.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/sweden_south_lower_20260320.pmtiles",
+          "size_mb": 882
+        },
+        {
+          "id": "sweden_south_upper",
+          "version": "2026-03-20",
+          "title": "Sweden Central",
+          "description": "Central Sweden including Stockholm.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/sweden_south_upper_20260320.pmtiles",
+          "size_mb": 1262
+        },
+        {
+          "id": "sweden_north",
+          "version": "2026-03-20",
+          "title": "Sweden North",
+          "description": "Northern Sweden including Lapland.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/sweden_north_20260320.pmtiles",
+          "size_mb": 1016
+        }
+      ]
+    },
+    {
+      "name": "Europe \u2014 Southern",
+      "slug": "europe-southern",
+      "description": "Map tiles for Italy, Spain, Croatia, and Slovenia.",
+      "icon": "IconMap",
+      "language": "en",
+      "resources": [
+        {
+          "id": "italy_north",
+          "version": "2026-03-20",
+          "title": "Italy North",
+          "description": "Milan, Venice, and Turin.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/italy_north_20260320.pmtiles",
+          "size_mb": 1803
+        },
+        {
+          "id": "italy_center",
+          "version": "2026-03-20",
+          "title": "Italy Central",
+          "description": "Rome, Florence, and Naples.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/italy_center_20260320.pmtiles",
+          "size_mb": 627
+        },
+        {
+          "id": "italy_south",
+          "version": "2026-03-20",
+          "title": "Italy South & Islands",
+          "description": "Southern Italy, Sicily, and Sardinia.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/italy_south_20260320.pmtiles",
+          "size_mb": 251
+        },
+        {
+          "id": "spain_north_west",
+          "version": "2026-03-20",
+          "title": "Spain Northwest",
+          "description": "Galicia and Asturias.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/spain_north_west_20260320.pmtiles",
+          "size_mb": 991
+        },
+        {
+          "id": "spain_north_east",
+          "version": "2026-03-20",
+          "title": "Spain Northeast",
+          "description": "Barcelona and the Basque Country.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/spain_north_east_20260320.pmtiles",
+          "size_mb": 1090
+        },
+        {
+          "id": "spain_south",
+          "version": "2026-03-20",
+          "title": "Spain South",
+          "description": "Madrid, Seville, and the Canary Islands.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/spain_south_20260320.pmtiles",
+          "size_mb": 977
+        },
+        {
+          "id": "croatia",
+          "version": "2026-03-20",
+          "title": "Croatia",
+          "description": "Map tiles for Croatia.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/croatia_20260320.pmtiles",
+          "size_mb": 1138
+        },
+        {
+          "id": "slovenia",
+          "version": "2026-03-20",
+          "title": "Slovenia",
+          "description": "Map tiles for Slovenia.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/slovenia_20260320.pmtiles",
+          "size_mb": 593
+        }
+      ]
+    },
+    {
+      "name": "Europe \u2014 Alpine",
+      "slug": "europe-alpine",
+      "description": "Map tiles for Austria and Switzerland.",
+      "icon": "IconMap",
+      "language": "en",
+      "resources": [
+        {
+          "id": "austria",
+          "version": "2026-03-20",
+          "title": "Austria",
+          "description": "Map tiles for Austria.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/austria_20260320.pmtiles",
+          "size_mb": 1912
+        },
+        {
+          "id": "switzerland",
+          "version": "2026-03-20",
+          "title": "Switzerland",
+          "description": "Map tiles for Switzerland.",
+          "url": "https://github.com/whitespring/project-nomad-maps-europe/releases/download/v1/switzerland_20260320.pmtiles",
+          "size_mb": 932
+        }
+      ]
+    },
+    {
+      "name": "North America \u2014 US Pacific Region",
+      "slug": "north-america-us-pacific",
       "description": "Map assets for the Pacific region, including Alaska, California, Hawaii, Oregon, and Washington.",
       "icon": "IconMap",
       "language": "en",
@@ -51,8 +441,8 @@
       ]
     },
     {
-      "name": "Mountain Region",
-      "slug": "mountain",
+      "name": "North America \u2014 US Mountain Region",
+      "slug": "north-america-us-mountain",
       "description": "Map assets for the Mountain region, including Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, and Wyoming.",
       "icon": "IconMap",
       "language": "en",
@@ -124,8 +514,8 @@
       ]
     },
     {
-      "name": "West South Central",
-      "slug": "west-south-central",
+      "name": "North America \u2014 US West South Central",
+      "slug": "north-america-us-west-south-central",
       "description": "Map assets for the West South Central region, including Arkansas, Louisiana, Oklahoma, and Texas.",
       "icon": "IconMap",
       "language": "en",
@@ -165,8 +555,8 @@
       ]
     },
     {
-      "name": "East South Central",
-      "slug": "east-south-central",
+      "name": "North America \u2014 US East South Central",
+      "slug": "north-america-us-east-south-central",
       "description": "Map assets for the East South Central region, including Alabama, Kentucky, Mississippi, and Tennessee.",
       "icon": "IconMap",
       "language": "en",
@@ -206,8 +596,8 @@
       ]
     },
     {
-      "name": "South Atlantic",
-      "slug": "south-atlantic",
+      "name": "North America \u2014 US South Atlantic",
+      "slug": "north-america-us-south-atlantic",
       "description": "Map assets for the South Atlantic region, including Delaware, Florida, Georgia, Maryland, North Carolina, South Carolina, Virginia, and West Virginia.",
       "icon": "IconMap",
       "language": "en",
@@ -279,8 +669,8 @@
       ]
     },
     {
-      "name": "West North Central",
-      "slug": "west-north-central",
+      "name": "North America \u2014 US West North Central",
+      "slug": "north-america-us-west-north-central",
       "description": "Map assets for the West North Central region, including Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota, and South Dakota.",
       "icon": "IconMap",
       "language": "en",
@@ -344,8 +734,8 @@
       ]
     },
     {
-      "name": "East North Central",
-      "slug": "east-north-central",
+      "name": "North America \u2014 US East North Central",
+      "slug": "north-america-us-east-north-central",
       "description": "Map assets for the East North Central region, including Illinois, Indiana, Michigan, Ohio, and Wisconsin.",
       "icon": "IconMap",
       "language": "en",
@@ -393,8 +783,8 @@
       ]
     },
     {
-      "name": "Mid-Atlantic",
-      "slug": "mid-atlantic",
+      "name": "North America \u2014 US Mid-Atlantic",
+      "slug": "north-america-us-mid-atlantic",
       "description": "Map assets for the Mid-Atlantic region, including New Jersey, New York, and Pennsylvania.",
       "icon": "IconMap",
       "language": "en",
@@ -426,8 +816,8 @@
       ]
     },
     {
-      "name": "New England",
-      "slug": "new-england",
+      "name": "North America \u2014 US New England",
+      "slug": "north-america-us-new-england",
       "description": "Map assets for the New England region, including Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont.",
       "icon": "IconMap",
       "language": "en",
